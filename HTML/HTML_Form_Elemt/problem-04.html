@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Leave Request</title>
+</head>
+<body>
+
+    <h1>Employee Leave Request Form</h1>
+
+    <p><b>Apply for leave</b> by filling in the details given below.</p>
+
+    <hr>
+
+    <h2>Employee Information</h2>
+
+    <form>
+
+        <label for="name">Employee Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        <br><br>
+
+        <label for="id">Employee ID:</label>
+        <input type="text" id="id" name="id" minlength="4" maxlength="10" placeholder="Enter employee ID" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter email" required>
+        <br><br>
+
+        <label for="department">Department:</label>
+        <select id="department" name="department" required>
+            <option value="">Select Department</option>
+            <option value="hr">Human Resources</option>
+            <option value="it">Information Technology</option>
+            <option value="finance">Finance</option>
+            <option value="sales">Sales</option>
+            <option value="marketing">Marketing</option>
+            <option value="operations">Operations</option>
+        </select>
+
+        <hr>
+
+        <h2>Leave Details</h2>
+
+        <p>Select Leave Type:</p>
+
+        <input type="radio" id="casual" name="leave" value="casual" required>
+        <label for="casual">Casual Leave</label>
+
+        <input type="radio" id="sick" name="leave" value="sick">
+        <label for="sick">Sick Leave</label>
+
+        <input type="radio" id="earned" name="leave" value="earned">
+        <label for="earned">Earned Leave</label>
+
+        <input type="radio" id="work" name="leave" value="work">
+        <label for="work">Work From Home</label>
+
+        <input type="radio" id="other" name="leave" value="other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <label for="start">Start Date:</label>
+        <input type="date" id="start" name="start" required>
+        <br><br>
+
+        <label for="end">End Date:</label>
+        <input type="date" id="end" name="end" required>
+        <br><br>
+
+        <label for="days">Number of Leave Days:</label>
+        <input type="number" id="days" name="days" min="1" max="30" step="1" required>
+        <br><br>
+
+        <p>Will you be reachable during leave?</p>
+
+        <input type="radio" id="yes" name="reachable" value="yes" required>
+        <label for="yes">Yes</label>
+
+        <input type="radio" id="no" name="reachable" value="no">
+        <label for="no">No</label>
+
+        <br><br>
+
+        <label for="reason">Reason for Leave:</label>
+        <br>
+        <textarea id="reason" name="reason" rows="5" cols="40" minlength="10" maxlength="300" required></textarea>
+
+        <br><br>
+
+        <label for="contact">Alternate Contact Number:</label>
+        <input type="tel" id="contact" name="contact" pattern="[0-9]{10}" placeholder="Enter 10 digit number">
+
+        <br><br>
+
+        <label for="document">Supporting Document:</label>
+        <input type="file" id="document" name="document">
+
+        <br><br>
+
+        <input type="checkbox" id="declaration" name="declaration" value="accepted" required>
+        <label for="declaration">I declare that the information provided by me is correct.</label>
+
+        <br><br>
+
+        <input type="submit" value="Submit Leave Request">
+        <input type="reset" value="Reset">
+
+    </form>
+
+    <hr>
+
+    <h2>Leave Categories</h2>
+
+    <table border="1">
+        <tr>
+            <th>Leave Category</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>Casual Leave</td>
+            <td>Leave for personal work.</td>
+        </tr>
+        <tr>
+            <td>Sick Leave</td>
+            <td>Leave due to illness.</td>
+        </tr>
+        <tr>
+            <td>Earned Leave</td>
+            <td>Leave taken from earned balance.</td>
+        </tr>
+        <tr>
+            <td>Work From Home</td>
+            <td>Work from home instead of office.</td>
+        </tr>
+        <tr>
+            <td>Other</td>
+            <td>Any other type of leave.</td>
+        </tr>
+    </table>
+
+    <p><b>Note:</b> Please provide correct information while submitting the request.</p>
+
+</body>
+</html>
