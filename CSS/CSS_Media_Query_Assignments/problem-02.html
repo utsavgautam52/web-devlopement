@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rooms & Suits</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial;
+            background-color: white;
+        }
+
+        h1 {
+            text-align: center;
+            color: goldenrod;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            text-align: center;
+            color: gray;
+            margin-bottom: 30px;
+        }
+
+        .rooms {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .room {
+            flex: 1;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .room img {
+            max-width: 100%;
+            border-radius: 2px;
+        }
+
+        .room h2 {
+            color: black;
+            font-size: 18px;
+            margin: 10px;
+        }
+
+        .price {
+            color: goldenrod;
+            font-size: 12px;
+        }
+
+        @media screen and (max-width: 800px) {
+            .rooms {
+                flex-wrap: wrap;
+            }
+
+            .room {
+                flex: 0 0 45%;
+            }
+        }
+
+        @media screen and (max-width: 500px) {
+            .rooms {
+                flex-direction: column;
+            }
+
+            .room {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Rooms & Suits</h1>
+
+    <p class="description">
+        Far far away, behind the word mountains, far from the countries
+        Vokalia and Consonantia, there live the blind texts.
+    </p>
+
+    <div class="rooms">
+
+        <div class="room">
+            <img src="images/single-room.jpg">
+            <h2>Single Room</h2>
+            <p class="price">$90 / PER NIGHT</p>
+        </div>
+
+        <div class="room">
+            <img src="images/family-room.jpg">
+            <h2>Family Room</h2>
+            <p class="price">$120 / PER NIGHT</p>
+        </div>
+
+        <div class="room">
+            <img src="images/presidential-room.jpg">
+            <h2>Presidential Room</h2>
+            <p class="price">$250 / PER NIGHT</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Investors</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial;
+            background-color: white;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            text-align: center;
+            color: gray;
+            margin-bottom: 30px;
+        }
+
+        .investors {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 25px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            text-align: center;
+            border: 1px solid lightgray;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .card img {
+            width: 100%;
+            max-width: 200px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            font-size: 20px;
+            margin: 15px 0 8px 0;
+        }
+
+        .card p {
+            color: gray;
+            margin: 5px;
+        }
+
+        @media screen and (max-width: 800px) {
+            .investors {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media screen and (max-width: 500px) {
+            body {
+                padding: 20px;
+            }
+
+            .investors {
+                grid-template-columns: 1fr;
+            }
+
+            .card img {
+                max-width: 250px;
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Investors</h1>
+
+    <p class="description">
+        Meet the industry leaders who support our journey.
+    </p>
+
+    <div class="investors">
+
+        <div class="card">
+            <img src="images/vijay.jpg">
+            <h2>Vijay Shekhar Sharma</h2>
+            <p>Founder & CEO</p>
+            <p>Paytm</p>
+        </div>
+
+        <div class="card">
+            <img src="images/kunal.jpg">
+            <h2>Kunal Shah</h2>
+            <p>Founder</p>
+            <p>CRED</p>
+        </div>
+
+        <div class="card">
+            <img src="images/amrish.jpg">
+            <h2>Amrish Rau</h2>
+            <p>CEO</p>
+            <p>Pine Labs</p>
+        </div>
+
+        <div class="card">
+            <img src="images/sampad.jpg">
+            <h2>Sampad Swain</h2>
+            <p>Co-Founder & CEO</p>
+            <p>Instamojo</p>
+        </div>
+
+        <div class="card">
+            <img src="images/ankush.jpg">
+            <h2>Ankush Sachdeva</h2>
+            <p>Co-Founder & CEO</p>
+            <p>ShareChat</p>
+        </div>
+
+        <div class="card">
+            <img src="images/bhanu.jpg">
+            <h2>Bhanu Pratap Singh</h2>
+            <p>Co-Founder & CTO</p>
+            <p>ShareChat</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

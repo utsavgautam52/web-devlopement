@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grid Area Layout</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            grid-template-rows: 60px 1fr;
+            grid-template-areas:
+                "nav nav"
+                "left right";
+            gap: 10px;
+        }
+
+        .navigation {
+            grid-area: nav;
+            background-color: yellow;
+            padding: 15px;
+            font-size: 25px;
+        }
+
+        .left-box {
+            grid-area: left;
+            background-color: red;
+            padding: 20px;
+            min-height: 180px;
+        }
+
+        .right-boxes {
+            grid-area: right;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .right-box {
+            background-color: lime;
+            padding: 20px;
+            flex: 1;
+        }
+
+        @media screen and (max-width: 800px) {
+            .container {
+                grid-template-columns: 1fr 1fr 1fr;
+                grid-template-rows: 60px 180px 100px;
+                grid-template-areas:
+                    "nav nav nav"
+                    "left left left"
+                    "right right right";
+            }
+
+            .right-boxes {
+                flex-direction: row;
+                gap: 20px;
+            }
+        }
+
+        @media screen and (max-width: 500px) {
+            .container {
+                grid-template-columns: 1fr;
+                grid-template-rows: 60px 180px 140px 140px 140px;
+                grid-template-areas:
+                    "nav"
+                    "left"
+                    "right"
+                    "right"
+                    "right";
+            }
+
+            .right-boxes {
+                display: contents;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="navigation">
+            Navigation
+        </div>
+
+        <div class="left-box">
+            LEFT BOX
+        </div>
+
+        <div class="right-boxes">
+
+            <div class="right-box">
+                RIGHT BOX 1
+            </div>
+
+            <div class="right-box">
+                RIGHT BOX 2
+            </div>
+
+            <div class="right-box">
+                RIGHT BOX 3
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

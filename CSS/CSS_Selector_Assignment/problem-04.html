@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Periodic Table of Elements</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+            background-color: white;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: black;
+            margin-bottom: 30px;
+        }
+
+        .periodic-table {
+            width: 1000px;
+            margin: auto;
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: repeat(18, 1fr);
+            gap: 5px;
+            margin-bottom: 5px;
+        }
+
+        .element {
+            height: 65px;
+            border: 1px solid black;
+            border-radius: 4px;
+            text-align: center;
+            padding: 5px;
+            box-shadow: 1px 1px 3px gray;
+        }
+
+        .number {
+            font-size: 12px;
+            text-align: left;
+        }
+
+        .symbol {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .name {
+            font-size: 10px;
+        }
+
+        .empty {
+            border: none;
+            box-shadow: none;
+        }
+
+        .pink {
+            background-color: pink;
+        }
+
+        .lightblue {
+            background-color: lightblue;
+        }
+
+        .lightgreen {
+            background-color: lightgreen;
+        }
+
+        .yellow {
+            background-color: yellow;
+        }
+
+        .orange {
+            background-color: orange;
+        }
+
+        .purple {
+            background-color: plum;
+        }
+
+        #silicon {
+            background-color: orange;
+            border: 3px solid red;
+        }
+
+        .special-elements {
+            margin-top: 25px;
+            width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .special-row {
+            display: grid;
+            grid-template-columns: repeat(15, 1fr);
+            gap: 5px;
+            margin-bottom: 5px;
+        }
+
+        .special-title {
+            text-align: center;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>THE PERIODIC TABLE OF ELEMENTS</h1>
+
+    <div class="periodic-table">
+
+        <div class="row">
+            <div class="element pink">
+                <div class="number">1</div>
+                <div class="symbol">H</div>
+                <div class="name">Hydrogen</div>
+            </div>
+
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+
+            <div class="element purple">
+                <div class="number">2</div>
+                <div class="symbol">He</div>
+                <div class="name">Helium</div>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <div class="element lightblue">
+                <div class="number">3</div>
+                <div class="symbol">Li</div>
+                <div class="name">Lithium</div>
+            </div>
+
+            <div class="element lightgreen">
+                <div class="number">4</div>
+                <div class="symbol">Be</div>
+                <div class="name">Beryllium</div>
+            </div>
+
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+
+            <div class="element yellow">
+                <div class="number">5</div>
+                <div class="symbol">B</div>
+                <div class="name">Boron</div>
+            </div>
+
+            <div class="element yellow">
+                <div class="number">6</div>
+                <div class="symbol">C</div>
+                <div class="name">Carbon</div>
+            </div>
+
+            <div class="element yellow">
+                <div class="number">7</div>
+                <div class="symbol">N</div>
+                <div class="name">Nitrogen</div>
+            </div>
+
+            <div class="element yellow">
+                <div class="number">8</div>
+                <div class="symbol">O</div>
+                <div class="name">Oxygen</div>
+            </div>
+
+            <div class="element purple">
+                <div class="number">9</div>
+                <div class="symbol">F</div>
+                <div class="name">Fluorine</div>
+            </div>
+
+            <div class="element purple">
+                <div class="number">10</div>
+                <div class="symbol">Ne</div>
+                <div class="name">Neon</div>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <div class="element lightblue">
+                <div class="number">11</div>
+                <div class="symbol">Na</div>
+                <div class="name">Sodium</div>
+            </div>
+
+            <div class="element lightgreen">
+                <div class="number">12</div>
+                <div class="symbol">Mg</div>
+                <div class="name">Magnesium</div>
+            </div>
+
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+            <div class="element empty"></div>
+
+            <div class="element" id="silicon">
+                <div class="number">14</div>
+                <div class="symbol">Si</div>
+                <div class="name">Silicon</div>
+            </div>
+
+            <div class="element yellow">
+                <div class="number">15</div>
+                <div class="symbol">P</div>
+                <div class="name">Phosphorus</div>
+            </div>
+
+            <div class="element yellow">
+                <div class="number">16</div>
+                <div class="symbol">S</div>
+                <div class="name">Sulfur</div>
+            </div>
+
+            <div class="element purple">
+                <div class="number">17</div>
+                <div class="symbol">Cl</div>
+                <div class="name">Chlorine</div>
+            </div>
+
+            <div class="element purple">
+                <div class="number">18</div>
+                <div class="symbol">Ar</div>
+                <div class="name">Argon</div>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <div class="element lightblue">
+                <div class="number">19</div>
+                <div class="symbol">K</div>
+                <div class="name">Potassium</div>
+            </div>
+
+            <div class="element lightgreen">
+                <div class="number">20</div>
+                <div class="symbol">Ca</div>
+                <div class="name">Calcium</div>
+            </div>
+
+            <div class="element orange">
+                <div class="number">21</div>
+                <div class="symbol">Sc</div>
+                <div class="name">Scandium</div>
+            </div>
+
+            <div class="element orange">
+                <div class="number">22</div>
+                <div class="symbol">Ti</div>
+                <div class="name">Titanium</div>
+            </div>
+
+            <div class="element orange">
+                <div class="number">23</div>
+                <div class="symbol">V</div>
+                <div class="name">Vanadium</div>
+            </div>
+
+            <div class="element orange">
+                <div class="number">24</div>
+                <div class="symbol">Cr</div>
+                <div class="name">Chromium</div>
+            </div>
+
+            <div class="element orange">
+                <div class="number">25</div>
+                <div class="symbol">Mn</div>
+                <div class="name">Manganese</div>
+            </div>
+
+            <div class="element orange">
+                <div class="number">26</div>
+                <div class="symbol">Fe</div>
+                <div class="name">Iron</div>
+            </div>
+
+            <div class="element orange">
+                <div class="number">27</div>
+                <div class="symbol">Co</div>
+                <div class="name">Cobalt</div>
+            </div>
+
+            <div class="element orange">
+                <div class="number">28</div>
+                <div class="symbol">Ni</div>
+                <div class="name">Nickel</div>
+            </div>
+
+            <div class="element orange">
+                <div class="number">29</div>
+                <div class="symbol">Cu</div>
+                <div class="name">Copper</div>
+            </div>
+
+            <div class="element orange">
+                <div class="number">30</div>
+                <div class="symbol">Zn</div>
+                <div class="name">Zinc</div>
+            </div>
+
+            <div class="element yellow">
+                <div class="number">31</div>
+                <div class="symbol">Ga</div>
+                <div class="name">Gallium</div>
+            </div>
+
+            <div class="element yellow">
+                <div class="number">32</div>
+                <div class="symbol">Ge</div>
+                <div class="name">Germanium</div>
+            </div>
+
+            <div class="element yellow">
+                <div class="number">33</div>
+                <div class="symbol">As</div>
+                <div class="name">Arsenic</div>
+            </div>
+
+            <div class="element yellow">
+                <div class="number">34</div>
+                <div class="symbol">Se</div>
+                <div class="name">Selenium</div>
+            </div>
+
+            <div class="element purple">
+                <div class="number">35</div>
+                <div class="symbol">Br</div>
+                <div class="name">Bromine</div>
+            </div>
+
+            <div class="element purple">
+                <div class="number">36</div>
+                <div class="symbol">Kr</div>
+                <div class="name">Krypton</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="special-elements">
+
+        <div class="special-title">Lanthanides</div>
+
+        <div class="special-row">
+            <div class="element lightblue">
+                <div class="number">57</div>
+                <div class="symbol">La</div>
+                <div class="name">Lanthanum</div>
+            </div>
+
+            <div class="element lightblue">
+                <div class="number">58</div>
+                <div class="symbol">Ce</div>
+                <div class="name">Cerium</div>
+            </div>
+
+            <div class="element lightblue">
+                <div class="number">59</div>
+                <div class="symbol">Pr</div>
+                <div class="name">Praseodymium</div>
+            </div>
+
+            <div class="element lightblue">
+                <div class="number">60</div>
+                <div class="symbol">Nd</div>
+                <div class="name">Neodymium</div>
+            </div>
+
+            <div class="element lightblue">
+                <div class="number">61</div>
+                <div class="symbol">Pm</div>
+                <div class="name">Promethium</div>
+            </div>
+        </div>
+
+        <div class="special-title">Actinides</div>
+
+        <div class="special-row">
+            <div class="element pink">
+                <div class="number">89</div>
+                <div class="symbol">Ac</div>
+                <div class="name">Actinium</div>
+            </div>
+
+            <div class="element pink">
+                <div class="number">90</div>
+                <div class="symbol">Th</div>
+                <div class="name">Thorium</div>
+            </div>
+
+            <div class="element pink">
+                <div class="number">91</div>
+                <div class="symbol">Pa</div>
+                <div class="name">Protactinium</div>
+            </div>
+
+            <div class="element pink">
+                <div class="number">92</div>
+                <div class="symbol">U</div>
+                <div class="name">Uranium</div>
+            </div>
+
+            <div class="element pink">
+                <div class="number">93</div>
+                <div class="symbol">Np</div>
+                <div class="name">Neptunium</div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
